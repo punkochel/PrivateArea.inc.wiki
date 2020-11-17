@@ -6,7 +6,7 @@ PrivateArea.inc is a library that allows you to create private areas on a server
 * When a player tries to enter a private area, they are knocked back.
 
 ### Limitations:
-* Streamer and foreach are required to work with this library.
+* [Streamer](https://github.com/samp-incognito/samp-streamer-plugin/releases) and [foreach](https://github.com/karimcambridge/samp-foreach/releases) are required to work with this library.
 * You can only create zones with type Sphere.
 
 ### Constants:
